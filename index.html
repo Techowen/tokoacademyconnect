@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Academy Social Media</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0d5a5a 0%, #2d5f3f 50%, #6b7f3c 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: linear-gradient(135deg, #0d5a5a 0%, #2d5f3f 50%, #6b7f3c 100%);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+
+        .header {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo {
+            max-width: 300px;
+            height: auto;
+        }
+
+        .header-text h2 {
+            color: #5a9e7d;
+            font-size: 28px;
+            margin: 0;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .header-text p {
+            color: #6b8f8f;
+            font-size: 12px;
+            margin: 5px 0 0 0;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            color: #b8bcc8;
+            font-size: 18px;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .section-title {
+            color: #b8bcc8;
+            font-size: 12px;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .buttons-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 35px;
+            
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 14px 20px;
+            background: #6b7f3c;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #5e7235;
+            border-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn.primary {
+            background:  #6b7f3c 
+        }
+
+        .btn.primary:hover {
+            background: #6b7f3c 
+        }
+
+        .btn i {
+            font-size: 18px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 20px;
+        }
+
+        .social-link:hover {
+            background:  #6b7f3c;
+            border-color: rgba(123, 104, 238, 0.8);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(123, 104, 238, 0.4);
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .btn {
+                font-size: 14px;
+                padding: 12px 16px;
+            }
+
+            .social-link {
+                width: 45px;
+                height: 45px;
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Logo -->
+        <div class="header">
+            <img src="Toko Academy Logo.png" alt="Toko Academy Logo" class="logo">
+    
+        </div>
+        
+        <!-- Main Heading -->
+        <h1>Connect with us</h1>
+        
+        <!-- Action Buttons -->
+        <div class="buttons-group">
+            <a href="https://www.tokoacademy.org" target="_blank" class="btn primary">
+                <i class="fas fa-globe"></i> Visit Our Website
+            </a>
+            <a href="mailto:tokoacademyinstitute@gmail.com" class="btn">
+                <i class="fas fa-envelope"></i> Email Us
+            </a>
+            <a href="https://wa.me/9083654678" target="_blank" class="btn">
+                <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+            <a href="tel:+2348128561493" class="btn">
+                <i class="fas fa-phone"></i> Call Us
+            </a>
+            <a href="https://www.tokoacademy.org/courses" target="_blank" class="btn">
+                <i class="fas fa-book"></i> Our Courses
+            </a>
+            <a href="https://www.tokoacademy.org/category/in-the-news/" target="_blank" class="btn">
+                <i class="fas fa-newspaper"></i> Read Our Blog
+            </a>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="social-links">
+            <a href="https://www.facebook.com/tokoacademy" target="_blank" class="social-link" title="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.twitter.com/tokoacademy" target="_blank" class="social-link" title="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://www.instagram.com/tokoacademy" target="_blank" class="social-link" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/company/tokoacademy" target="_blank" class="social-link" title="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://www.youtube.com/@tokoacademy" target="_blank" class="social-link" title="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
